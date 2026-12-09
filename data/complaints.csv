@@ -1,0 +1,29 @@
+ComplaintID,CustomerID,Channel,Complaint,TrueCategory,TrueUrgency
+C101,SB1001,app,There are two debit card payments at a petrol pump I never visited. Please block my card now.,Card,high
+C102,SB1002,branch,My home loan EMI was debited twice this month and my account is now overdrawn.,Loan,high
+C103,SB1003,email,Please send me the list of documents needed to open a joint savings account.,Account,low
+C104,SB1004,app,The mobile app crashes as soon as I open the fund transfer screen.,Digital,medium
+C105,SB1005,phone,My credit card was declined at a shop even though I have plenty of limit left.,Card,medium
+C106,SB1006,email,I want to know the current interest rate for a personal loan of five lakh rupees.,Loan,low
+C107,SB1007,branch,Money I deposited by cheque last week still does not show in my savings account.,Account,medium
+C108,SB1008,app,I am not receiving the OTP for net banking login so I cannot pay my bills today.,Digital,high
+C109,SB1009,phone,The ATM did not give me cash but my account was debited ten thousand rupees.,Card,high
+C110,SB1010,email,My car loan statement shows a late fee although I paid the EMI on time.,Loan,medium
+C111,SB1011,branch,I would like to update the mobile number linked to my savings account.,Account,low
+C112,SB1012,app,UPI payments from your app fail every time with a server error.,Digital,medium
+C113,SB1013,phone,I lost my wallet with my debit card in it this morning.,Card,high
+C114,SB1014,email,Can I prepay part of my education loan without any charges?,Loan,low
+C115,SB1015,branch,My salary account was frozen without notice and my rent is due tomorrow.,Account,high
+C116,SB1016,email,The bank website shows an error page when I try to download my account statement.,Digital,medium
+C117,SB1017,phone,I want to increase the daily withdrawal limit on my debit card.,Card,low
+C118,SB1018,branch,My loan application was rejected and nobody told me the reason.,Loan,medium
+C119,SB1019,app,The interest credited to my fixed deposit this quarter seems lower than promised.,Account,medium
+C120,SB1020,app,The app logged me out and now says my user ID is locked.,Digital,high
+C121,SB1021,email,How do I get a new PIN for my credit card?,Card,low
+C122,SB1022,phone,The bank is charging me penalty interest on my gold loan that I already closed.,Loan,medium
+C123,SB1023,branch,Please explain the new charges on my current account for cash deposits.,Account,low
+C124,SB1024,email,I set up a standing instruction in net banking but the payment did not happen.,Digital,medium
+C125,SB1025,app,help,Account,low
+C126,1026,phone,My debit card expired and the new one has not arrived yet.,Card,medium
+C127,SB1027,fax,I want to close my recurring deposit before maturity.,Account,low
+C128,SB1028,email,,Loan,low
